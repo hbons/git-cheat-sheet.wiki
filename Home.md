@@ -14,6 +14,3 @@ Le fichier .bib pourra également ếtre stocké sur la forge
 # Les documents de travail
 
 # Les scripts et traitements de données
-
-Voir s'il est possible d'utiliser un serveur subversion??,
-
